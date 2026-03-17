@@ -1,0 +1,13 @@
+:root {
+    --primary-bg-color: #1a1a1a; /* Primary background color */
+    --header-bg-color: var(--primary-bg-color); /* Header background color */
+    --hero-bg-color: var(--primary-bg-color); /* Hero background color */
+    --footer-bg-color: var(--primary-bg-color); /* Footer background color */
+    --text-color: #ffffff; /* Text color */
+    --accent-color: #14b8a6; /* Accent color */
+    --gray-light: #f8f8f8; /* Light gray for section backgrounds */
+    --gray-medium: #666666; /* Medium gray for secondary text */
+    --gray-dark: #333333; /* Dark gray for primary text on light backgrounds */
+    --border-radius: 8px; /* Border radius for buttons and cards */
+    --transition-speed: 0.3s; /* Transition speed for hover effects */
+}

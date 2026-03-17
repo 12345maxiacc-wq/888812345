@@ -1,0 +1,65 @@
+/* Main styles for the Calculation Tools Nest React components */
+
+/* Importing CSS variables for theming */
+@import './variables.css';
+
+/* Global styles */
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+}
+
+/* Header styles */
+header {
+    background-color: var(--header-bg-color);
+    color: var(--header-text-color);
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Hero section styles */
+.hero {
+    background-color: var(--hero-bg-color);
+    color: var(--hero-text-color);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+/* Tools grid styles */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}
+
+/* Blog list styles */
+.blog-list {
+    padding: 1rem;
+}
+
+/* Sidebar styles */
+.sidebar {
+    background-color: var(--sidebar-bg-color);
+    padding: 1rem;
+}
+
+/* Footer styles */
+footer {
+    background-color: var(--footer-bg-color);
+    color: var(--footer-text-color);
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,85 @@
+/*
+Theme Name: Calculation Tools Nest
+Theme URI: https://example.com/calculation-tools-nest
+Author: AI Studio
+Author URI: https://example.com
+Description: An online tools directory with a blog, featuring a React frontend and customizable settings via WordPress Customizer.
+Version: 1.0
+License: GNU General Public License v2 or later
+Text Domain: calculation-tools-nest
+
+*/
+
+/* CSS Variables for Theming */
+:root {
+    --primary-bg-color: #1a1a1a; /* Primary Background Color */
+    --header-text-color: #ffffff; /* Header Text Color */
+    --hero-text-color: #ffffff; /* Hero Text Color */
+    --button-bg-color: #ffffff; /* Button Background Color */
+    --button-text-color: #1a1a1a; /* Button Text Color */
+    --footer-bg-color: #1a1a1a; /* Footer Background Color */
+    --footer-text-color: #ffffff; /* Footer Text Color */
+}
+
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;
+    color: var(--footer-text-color);
+    background-color: var(--primary-bg-color);
+}
+
+/* Header Styles */
+header {
+    background-color: var(--primary-bg-color);
+    color: var(--header-text-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Hero Section Styles */
+.hero {
+    background-color: var(--primary-bg-color);
+    color: var(--hero-text-color);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+/* Button Styles */
+button {
+    background-color: var(--button-bg-color);
+    color: var(--button-text-color);
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer Styles */
+footer {
+    background-color: var(--footer-bg-color);
+    color: var(--footer-text-color);
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    header {
+        padding: 1rem;
+    }
+
+    .hero {
+        padding: 1rem;
+    }
+
+    button {
+        width: 100%;
+    }
+}
